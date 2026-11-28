@@ -4,14 +4,16 @@ form{
     grid-auto-columns: 1fr 1fr;
     gap:3rem 2rem;
 }
-#error-msg{
-    grid-column: 1 / -1;
-    place-self: center;
-    padding: 0 3rem;
-    border-radius: 10px;
-    background-color: darkred;
-    color: whitesmoke;
-}
+
 #submit-btn{
     grid-column: 1 / -1;
+}
+.error{
+    color:red;
+}
+input:user-invalid{
+    border-color: darkred;
+}
+input:user-valid{
+    border-color: greenyellow;
 }

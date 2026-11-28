@@ -240,7 +240,7 @@ textarea:focus {
 input:invalid,
 select:invalid,
 textarea:invalid {
-  border: 2px solid var(--red);
+  /* border: 2px solid var(--red); */
   outline: none;
 }
 

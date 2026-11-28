@@ -20,34 +20,87 @@
   <body>
     <form novalidate>
       <div>
-        <label for="name-input">Name: </label>
-        <input type="text" name="name" id="name-input" />
+        <label for="name-input">Name:</label>
+        <input
+          type="text"
+          name="name"
+          id="name-input"
+          placeholder="dave"
+          required
+          minlength="2"
+          maxlength="50"
+          autocomplete="name"
+        />
+        <span class="error" id="name-error" aria-live="polite"></span>
       </div>
+
       <div>
-        <label for="email-input">Email: </label>
-        <input type="email" name="email" id="email-input" />
+        <label for="email-input">Email:</label>
+        <input
+          type="email"
+          name="email"
+          id="email-input"
+          placeholder="mail@gmail.com"
+          required
+          autocomplete="email"
+        />
+        <span class="error" id="email-error" aria-live="polite"></span>
       </div>
+
       <div>
-        <label for="country-input">Country </label>
-        <select name="country" id="country-input">
+        <label for="country-input">Country:</label>
+        <select name="country" id="country-input" required autocomplete="country">
+          <option value="" disabled selected>-- Select a country --</option>
           <option value="india">India</option>
           <option value="usa">USA</option>
           <option value="canada">Canada</option>
+          <option value="uk">United Kingdom</option>
+          <option value="australia">Australia</option>
+          <option value="germany">Germany</option>
+          <option value="japan">Japan</option>
+          <option value="brazil">Brazil</option>
         </select>
+        <span class="error" id="country-error" aria-live="polite"></span>
       </div>
+
       <div>
-        <label for="postal-code-input">Postal code: </label>
-        <input type="text" name="zip" id="postal-code-input" />
+        <label for="postal-code-input">Postal code:</label>
+        <input
+          type="text"
+          name="postal-code"
+          id="postal-code-input"
+          required
+          autocomplete="postal-code"
+        />
+        <span class="error" id="postal-code-error" aria-live="polite"></span>
       </div>
+
       <div>
         <label for="password-input">Password:</label>
-        <input type="password" name="password" id="password-input" />
+        <input
+          type="password"
+          name="password"
+          id="password-input"
+          required
+          minlength="8"
+          autocomplete="new-password"
+        />
+        <span class="error" id="password-error" aria-live="polite"></span>
       </div>
+
       <div>
         <label for="cnf-password-input">Confirm Password:</label>
-        <input type="password" name="cnf-password" id="cnf-password-input" />
+        <input
+          type="password"
+          name="cnf-password"
+          id="cnf-password-input"
+          required
+          minlength="8"
+          autocomplete="new-password"
+        />
+        <span class="error" id="cnf-password-error" aria-live="polite"></span>
       </div>
-      <span id="error-msg"></span>
+
       <button type="submit" id="submit-btn">Submit</button>
     </form>
   </body>
