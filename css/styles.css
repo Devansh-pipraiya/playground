@@ -17,3 +17,8 @@ select:user-invalid,input:user-invalid{
 select:user-valid,input:user-valid{
     border-color: greenyellow;
 }
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

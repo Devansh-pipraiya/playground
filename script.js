@@ -9,7 +9,37 @@ const submitBtn = document.getElementById("submit-btn");
 
 form.addEventListener("submit", (e) => {
   e.preventDefault();
+
+  let isValid = checkName();
+
+  if (isValid) {
+    insertErrMsg("✅ 👍", form);
+  } else {
+    insertErrMsg("⛔ please fill all the fields", form);
+  }
+
+  //   if (form.checkValidity()) {
+  //     console.log(checkName());
+  //     insertErrMsg("✅ 👍", form);
+  //   } else {
+  //     insertErrMsg("⛔ please fill all the fields", form);
+  //   }
 });
+
+const checkName = () => {
+  nameInp.setCustomValidity("");
+  if (!nameInp.validity.valid) return false;
+
+  const name = nameInp.value.trim();
+  const onlyLetters = /^[A-Za-z]+$/; // Only alphabets, no spaces, no dots, no symbols
+
+  if (!onlyLetters.test(name)) {
+    insertErrMsg("Only alphabets are allowed ", nameInp);
+    nameInp.setCustomValidity("only alphabets are allowed");
+    return false;
+  }
+  return true;
+};
 
 function insertErrMsg(msg = "", inputEl) {
   const next = inputEl.nextElementSibling;
@@ -24,7 +54,7 @@ function insertErrMsg(msg = "", inputEl) {
 function attachValidation(inputEl, messages) {
   inputEl.addEventListener("input", () => {
     const value = inputEl.validity;
-    // console.log(value);
+    console.log(value);
     insertErrMsg("", inputEl);
 
     if (value.valueMissing) insertErrMsg(messages.valueMissing, inputEl);
