@@ -11,9 +11,9 @@ form{
 .error{
     color:red;
 }
-input:user-invalid{
+select:user-invalid,input:user-invalid{
     border-color: darkred;
 }
-input:user-valid{
+select:user-valid,input:user-valid{
     border-color: greenyellow;
 }
