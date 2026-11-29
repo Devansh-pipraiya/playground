@@ -2,14 +2,18 @@ form{
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-auto-columns: 1fr 1fr;
+    width: 55vw;
     gap:3rem 2rem;
 }
 
 #submit-btn{
     grid-column: 1 / -1;
 }
-.error{
-    color:red;
+.msg--error{
+    color: red
+}
+.msg--success{
+    color: green;
 }
 select:user-invalid,input:user-invalid{
     border-color: darkred;
