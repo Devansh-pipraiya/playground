@@ -2,8 +2,9 @@ form{
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-auto-columns: 1fr 1fr;
-    width: 55vw;
-    gap:3rem 2rem;
+    width: 50vw;
+    gap: 2rem;
+    margin:1rem;
 }
 
 #submit-btn{
